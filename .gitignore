@@ -1,6 +1,5 @@
 /hello
 coverage.out
 tags
-!gospace/src/github.com/betterplace/betterplace-hello
-gospace
+.gospace
 cscope.out

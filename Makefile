@@ -6,7 +6,7 @@ REMOTE_LATEST_TAG := eu.gcr.io/${PROJECT_ID}/$(DOCKER_IMAGE_LATEST)
 REMOTE_TAG = eu.gcr.io/$(PROJECT_ID)/$(DOCKER_IMAGE)
 REVISION := $(shell git rev-parse HEAD)
 REVISION_SHORT := $(shell echo $(REVISION) | head -c 7)
-GOPATH := $(shell pwd)/gospace
+GOPATH := $(shell pwd)/.gospace
 GOBIN = $(GOPATH)/bin
 
 .EXPORT_ALL_VARIABLES:
